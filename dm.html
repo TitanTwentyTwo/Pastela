@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pastela — DMs</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="dm">
+  <header class="header">
+    <nav class="nav container">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <div class="name">Pastela</div>
+      </a>
+      <div class="actions">
+        <a href="moodboards.html">Moodboards</a>
+        <a href="dm.html">DMs</a>
+        <a href="cart.html">Cart <span class="badge" data-cart-badge>0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="dm-wrap">
+      <div class="sidebar">
+        <div class="row" style="justify-content:space-between; margin-bottom:8px;">
+          <h3 style="margin:0;">Friends</h3>
+          <button id="btn-add-friend" class="btn subtle">+ Add</button>
+        </div>
+        <div id="friend-list"></div>
+      </div>
+      <div class="panel" style="display:flex; flex-direction:column;">
+        <div id="chat" class="chat"></div>
+        <div class="controls">
+          <input id="chat-input" placeholder="Write a message…">
+          <button id="btn-send" class="btn">Send</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 Pastela — demo storefront</footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

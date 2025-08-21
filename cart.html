@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pastela — Cart</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="cart">
+  <header class="header">
+    <nav class="nav container">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <div class="name">Pastela</div>
+      </a>
+      <div class="actions">
+        <a href="moodboards.html">Moodboards</a>
+        <a href="dm.html">DMs</a>
+        <a href="cart.html">Cart <span class="badge" data-cart-badge>0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="panel">
+      <h2>Your Cart</h2>
+      <div id="cart-list" style="display:flex; flex-direction:column; gap:12px;"></div>
+      <div class="summary" style="margin-top:14px;">
+        <strong>Total</strong>
+        <strong id="cart-total">₹0</strong>
+      </div>
+      <div class="row" style="margin-top:14px;">
+        <button class="btn" id="btn-checkout">Checkout</button>
+        <a class="btn subtle" href="index.html">Continue shopping</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 Pastela — demo storefront</footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

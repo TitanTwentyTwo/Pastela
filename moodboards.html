@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pastela — Moodboards</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="boards">
+  <header class="header">
+    <nav class="nav container">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <div class="name">Pastela</div>
+      </a>
+      <div class="actions">
+        <a href="moodboards.html">Moodboards</a>
+        <a href="dm.html">DMs</a>
+        <a href="cart.html">Cart <span class="badge" data-cart-badge>0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="panel">
+      <div class="row" style="justify-content:space-between;">
+        <h2>Your Moodboards</h2>
+        <button id="btn-create-board" class="btn">+ Create</button>
+      </div>
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin:10px 0;" id="board-list"></div>
+      <div id="board-view" style="margin-top: 10px;">
+        <p>Select or create a board to view its items.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 Pastela — demo storefront</footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

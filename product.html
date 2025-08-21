@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pastela — Product</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="product">
+  <header class="header">
+    <nav class="nav container">
+      <a class="brand" href="index.html">
+        <div class="logo"></div>
+        <div class="name">Pastela</div>
+      </a>
+      <div class="actions">
+        <a href="moodboards.html">Moodboards</a>
+        <a href="dm.html">DMs</a>
+        <a href="cart.html">Cart <span class="badge" data-cart-badge>0</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="grid panel" id="product-wrap">
+      <div>
+        <div class="gallery" id="p-gallery"></div>
+      </div>
+      <div class="meta">
+        <h2 id="p-name">Product</h2>
+        <div class="price" id="p-price">—</div>
+        <p class="desc" id="p-desc"></p>
+        <div class="row" style="margin: 12px 0;">
+          <button id="btn-add-cart" class="btn">Add to Cart</button>
+        </div>
+
+        <div class="panel" style="margin-top:12px;">
+          <h3 style="margin:6px 0 10px;">Save to Moodboard</h3>
+          <div class="row">
+            <select id="board-select" class="select">
+              <option value="__new__">+ New moodboard…</option>
+            </select>
+            <button id="btn-add-board" class="btn subtle">Save</button>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:12px;">
+          <h3 style="margin:6px 0 10px;">Send via DM</h3>
+          <div class="row">
+            <select id="friend-select" class="select">
+              <option value="__new__">+ New friend…</option>
+            </select>
+            <button id="btn-send-dm" class="btn subtle">Send</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">© 2025 Pastela — demo storefront</footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
